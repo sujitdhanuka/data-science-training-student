@@ -1,0 +1,52 @@
+# 9. LLMs and generative AI
+
+How language models work inside, and how to build reliable tools with them.
+
+## Key ideas
+
+- **Token**: the unit a model reads. Cost and limits are counted in tokens.
+- **Attention**: lets each token take information from earlier ones.
+- **Temperature**: controls how adventurous the choice of the next token is.
+- **Vector database**: finds passages by meaning and filters them by metadata.
+- **RAG**: gives the model the right passages before it answers.
+- **Agent**: a loop in which the model picks a tool, your code checks and runs it, and the result goes back.
+- **LoRA**: trains a small correction and leaves the original weights alone.
+
+## When to use what
+
+| Situation | Use |
+|---|---|
+| Better wording or format | A better prompt |
+| Private or changing facts | RAG |
+| Fixed steps | A chain |
+| Steps not known in advance | An agent with limits |
+| A fixed style at scale | Fine-tuning |
+
+## Common mistakes
+
+- Changing prompts without measuring
+- Blaming the model when the right passage was never retrieved
+- Running model output without checking it
+- Using fine-tuning to add facts
+- Writing API keys in a notebook
+
+## Labs
+
+| Lab | You will build |
+|---|---|
+| [01_tokenisation](01_tokenisation.ipynb) | A byte-pair encoder |
+| [02_attention_and_mini_gpt](02_attention_and_mini_gpt.ipynb) | A small GPT trained on plays |
+| [03_running_llms](03_running_llms.ipynb) | Sampling, memory and quantisation |
+| [04_prompt_engineering](04_prompt_engineering.ipynb) | A measured prompt with checked output |
+| [05_embeddings_and_vector_database](05_embeddings_and_vector_database.ipynb) | An index by hand, FAISS and Chroma |
+| [06_rag](06_rag.ipynb) | A question-answering system with tests |
+| [07_chains_and_memory](07_chains_and_memory.ipynb) | Chains, routing and chat memory |
+| [08_agentic_ai](08_agentic_ai.ipynb) | A tool-using agent with limits and approval |
+| [09_finetuning_lora](09_finetuning_lora.ipynb) | LoRA from scratch and with PEFT |
+
+## Before you start
+
+- The labs use small open models on an ordinary processor, with **no API key**. The first run downloads about 1.5 GB.
+- `local_llm.py` loads the shared chat model. Set `LAB_MODEL` to try another one.
+- Small models make mistakes. The labs use them to teach testing and safe design, so read the wrong answers closely.
+- Allow 2 to 5 minutes for the slower cells in labs 2, 6 and 9.
