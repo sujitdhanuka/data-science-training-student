@@ -12,7 +12,7 @@ import nbformat
 
 ROOT = Path(__file__).resolve().parents[1]
 KIND = "student"
-LABS = 97
+LABS = 104
 PRIVATE = {
     "local path": r"/Users/\w+|/home/(?!runner)\w+|C:\\\\Users",
     "API key": r"sk-[A-Za-z0-9_-]{20,}|hf_[A-Za-z0-9]{20,}|AIza[\w-]{30,}|gh[pousr]_[A-Za-z0-9]{30,}|AKIA[0-9A-Z]{16}",

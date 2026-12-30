@@ -1,6 +1,6 @@
 # Data science training: student labs
 
-Ninety-seven hands-on notebooks, from first steps in Python to language models, explainable AI and automated checks. Each lab gives you a problem, some starter code and empty cells to fill in.
+One hundred and four hands-on notebooks, from first steps in Python to language models, explainable AI and automated checks. Each lab gives you a problem, some starter code and empty cells to fill in.
 
 | # | Module | Labs | Class labs | Topics |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ Ninety-seven hands-on notebooks, from first steps in Python to language models, 
 | 6 | [Visualisation and storytelling](06_visualisation_and_storytelling/README.md) | 3 | 1 | Chart choice, exploration, a story for decision makers |
 | 7 | [Neural networks](07_neural_networks/README.md) | 4 | 4 | Backpropagation, MLP, DNN, CNN, autoencoders |
 | 8 | [Text mining](08_text_mining/README.md) | 7 | 7 | spaCy, TF-IDF, SVD, word2vec, embeddings, sentiment |
-| 9 | [LLMs and generative AI](09_llm_and_generative_ai/README.md) | 11 | – | Tokens, a mini GPT, prompts, vector databases, RAG, agents, fine-tuning |
+| 9 | [LLMs and generative AI](09_llm_and_generative_ai/README.md) | 18 | – | Tokens, a mini GPT, prompts, vector databases, RAG, agents, text-to-SQL, fine-tuning, GANs |
 | 10 | [Explainable AI and governance](10_explainable_ai_and_governance/README.md) | 2 | – | SHAP, LIME, fairness, model cards |
 | 11 | [Vibe coding and CI/CD](11_vibe_coding_and_cicd/README.md) | 2 | – | AI-assisted coding, Git, GitHub Actions |
 

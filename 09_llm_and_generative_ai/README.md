@@ -10,6 +10,7 @@ How language models work inside, and how to build reliable tools with them.
 - **Vector database**: finds passages by meaning and filters them by metadata.
 - **RAG**: gives the model the right passages before it answers.
 - **Agent**: a loop in which the model picks a tool, your code checks and runs it, and the result goes back.
+- **GAN**: two networks that compete, one drawing and one spotting fakes.
 - **LoRA**: trains a small correction and leaves the original weights alone.
 
 ## When to use what
@@ -45,6 +46,15 @@ How language models work inside, and how to build reliable tools with them.
 | [09_finetuning_lora](09_finetuning_lora.ipynb) | LoRA from scratch and with PEFT |
 | [10_from_rnn_to_attention](10_from_rnn_to_attention.ipynb) | A sequence model, before and after attention |
 | [11_training_tokenisers](11_training_tokenisers.ipynb) | Your own tokenisers, compared |
+| [12_example_selection_and_output_parsers](12_example_selection_and_output_parsers.ipynb) | Prompts that pick their own examples, and replies turned into checked data |
+| [13_loading_and_splitting_documents](13_loading_and_splitting_documents.ipynb) | Loaders for text, CSV, JSON, web pages and PDFs, and a recursive splitter |
+| [14_summarising_long_documents](14_summarising_long_documents.ipynb) | Stuff, map-reduce and refine, compared on facts kept |
+| [15_questions_to_sql](15_questions_to_sql.ipynb) | A guarded assistant that queries a database |
+| [16_vector_search_in_sqlite](16_vector_search_in_sqlite.ipynb) | Search by meaning inside SQLite |
+| [17_quiz_maker](17_quiz_maker.ipynb) | A project: multiple-choice questions with quality checks |
+| [18_generative_adversarial_networks](18_generative_adversarial_networks.ipynb) | A GAN and a Wasserstein GAN that draw digits |
+
+A good order is 1–3, 10–11 (how models work), 4, 12 (prompts), 5, 16, 13, 6 (search and RAG), 7, 14, 15, 8 (chains and agents), 9, then the project in 17. Lab 18 stands alone.
 
 ## Open-source notebooks
 
@@ -55,4 +65,4 @@ The [open_source](open_source/README.md) folder has notebooks by **Sebastian Ras
 - The labs use small open models on an ordinary processor, with **no API key**. The first run downloads about 1.5 GB.
 - `local_llm.py` loads the shared chat model. Set `LAB_MODEL` to try another one.
 - Small models make mistakes. The labs use them to teach testing and safe design, so read the wrong answers closely.
-- Allow 2 to 5 minutes for the slower cells in labs 2, 6 and 9.
+- Allow 2 to 5 minutes for the slower cells in labs 2, 6, 9, 14, 15, 17 and 18.
