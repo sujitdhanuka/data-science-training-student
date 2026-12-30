@@ -37,3 +37,12 @@ How to describe data, reason about chance and decide how much a sample can tell 
 | [02_probability_and_distributions](02_probability_and_distributions.ipynb) | Screening test, staffing and quality questions |
 | [03_clt_and_confidence_intervals](03_clt_and_confidence_intervals.ipynb) | Sampling simulations and a bootstrap |
 | [04_hypothesis_testing](04_hypothesis_testing.ipynb) | A full test report for a website change |
+
+## Class labs
+
+Longer practice notebooks from classroom teaching, updated for current Python libraries. Labs first taught in R have been rewritten in Python.
+
+| Lab | Topic |
+|---|---|
+| [01_descriptive_statistics_and_z_scores](class_labs/01_descriptive_statistics_and_z_scores.ipynb) | Descriptive statistics and z-scores |
+| [02_clt_confidence_intervals_and_tests](class_labs/02_clt_confidence_intervals_and_tests.ipynb) | Central limit theorem, confidence intervals and tests |

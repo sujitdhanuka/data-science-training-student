@@ -35,3 +35,11 @@ A good analysis changes a decision only if people understand it.
 | [01_choosing_the_right_chart](01_choosing_the_right_chart.ipynb) | Repairs to a misleading chart |
 | [02_exploratory_analysis](02_exploratory_analysis.ipynb) | A full first look at customer data |
 | [03_data_story](03_data_story.ipynb) | A one-page story for a director |
+
+## Class labs
+
+Longer practice notebooks from classroom teaching, updated for current Python libraries. Labs first taught in R have been rewritten in Python.
+
+| Lab | Topic |
+|---|---|
+| [01_seaborn_hr_attrition](class_labs/01_seaborn_hr_attrition.ipynb) | Explore staff turnover with Seaborn |

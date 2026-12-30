@@ -40,3 +40,17 @@ Models that are quick to fit and easy to explain. They are strong baselines for 
 | [04_naive_bayes](04_naive_bayes.ipynb) | A classifier written from scratch |
 | [05_regularisation](05_regularisation.ipynb) | Ridge, lasso and elastic net compared |
 | [06_pca](06_pca.ipynb) | PCA from scratch and in a pipeline |
+
+## Class labs
+
+Longer practice notebooks from classroom teaching, updated for current Python libraries. Labs first taught in R have been rewritten in Python.
+
+| Lab | Topic |
+|---|---|
+| [01_simple_linear_regression](class_labs/01_simple_linear_regression.ipynb) | Simple linear regression |
+| [02_regression_diagnostics_and_vif](class_labs/02_regression_diagnostics_and_vif.ipynb) | Regression diagnostics and multicollinearity |
+| [03_multiple_linear_regression](class_labs/03_multiple_linear_regression.ipynb) | Multiple linear regression, start to finish |
+| [04_logistic_regression_bank](class_labs/04_logistic_regression_bank.ipynb) | Logistic regression for a bank campaign |
+| [05_naive_bayes_flight_delays](class_labs/05_naive_bayes_flight_delays.ipynb) | Naive Bayes, by hand and on flight delays |
+| [06_ridge_lasso_elastic_net](class_labs/06_ridge_lasso_elastic_net.ipynb) | Ridge, lasso and elastic net |
+| [07_pca_wine](class_labs/07_pca_wine.ipynb) | Principal component analysis on wine data |

@@ -35,3 +35,17 @@ The tools used in every later module. Start here even if you know another langua
 | [03_numpy](03_numpy.ipynb) | Store analysis without loops |
 | [04_pandas](04_pandas.ipynb) | A correct three-table join |
 | [05_data_cleaning](05_data_cleaning.ipynb) | A leak-free preparation pipeline |
+
+## Class labs
+
+Longer practice notebooks from classroom teaching, updated for current Python libraries. Labs first taught in R have been rewritten in Python.
+
+| Lab | Topic |
+|---|---|
+| [01_jupyter_notebooks](class_labs/01_jupyter_notebooks.ipynb) | Jupyter notebooks |
+| [02_python_basics](class_labs/02_python_basics.ipynb) | Python basics |
+| [03_python_numpy_pandas](class_labs/03_python_numpy_pandas.ipynb) | Python, NumPy and pandas |
+| [04_control_flow_and_functions](class_labs/04_control_flow_and_functions.ipynb) | Control flow and functions |
+| [05_numpy_and_pandas](class_labs/05_numpy_and_pandas.ipynb) | NumPy and pandas with credit data |
+| [06_pandas_preprocessing](class_labs/06_pandas_preprocessing.ipynb) | Preparing cricket data with pandas |
+| [07_numpy_and_pandas_in_depth](class_labs/07_numpy_and_pandas_in_depth.ipynb) | NumPy and pandas in depth |

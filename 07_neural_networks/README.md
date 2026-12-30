@@ -36,3 +36,16 @@ From a single neuron to networks that read images, first by hand and then in PyT
 | [02_mlp_and_dnn](02_mlp_and_dnn.ipynb) | A PyTorch training loop with early stopping |
 | [03_cnn](03_cnn.ipynb) | A CNN tested on shifted digits |
 | [04_autoencoder](04_autoencoder.ipynb) | Compression and fault detection |
+
+## Class labs
+
+Longer practice notebooks from classroom teaching, updated for current Python libraries. Labs first taught in R have been rewritten in Python.
+
+| Lab | Topic |
+|---|---|
+| [01_backpropagation](class_labs/01_backpropagation.ipynb) | Backpropagation with two weights |
+| [02_ann_back_orders](class_labs/02_ann_back_orders.ipynb) | A neural network for back orders |
+| [03_deep_learning_back_orders](class_labs/03_deep_learning_back_orders.ipynb) | Dropout and batch normalisation |
+| [04_autoencoder_anomaly_detection](class_labs/04_autoencoder_anomaly_detection.ipynb) | Find fraud with an autoencoder |
+
+The class labs use Keras (TensorFlow). The other labs in this module use PyTorch.

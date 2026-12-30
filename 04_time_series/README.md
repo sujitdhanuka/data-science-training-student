@@ -39,3 +39,16 @@ Data in time order needs its own methods, because each value depends on earlier 
 | [03_arima](03_arima.ipynb) | A full ARIMA workflow with a rolling test |
 | [04_sarima_and_sarimax](04_sarima_and_sarimax.ipynb) | Seasonal forecasts and promotion effects |
 | [05_spurious_regression_and_granger](05_spurious_regression_and_granger.ipynb) | False relationships and tests for useful ones |
+
+## Class labs
+
+Longer practice notebooks from classroom teaching, updated for current Python libraries. Labs first taught in R have been rewritten in Python.
+
+| Lab | Topic |
+|---|---|
+| [01_forecasting_methods_compared](class_labs/01_forecasting_methods_compared.ipynb) | Nine ways to forecast a price |
+| [02_arima_step_by_step](class_labs/02_arima_step_by_step.ipynb) | Build a seasonal ARIMA model step by step |
+| [03_tractor_sales](class_labs/03_tractor_sales.ipynb) | Tractor sales |
+| [04_arima_with_outside_data](class_labs/04_arima_with_outside_data.ipynb) | ARIMA with outside data (ARIMAX) |
+| [05_granger_causality](class_labs/05_granger_causality.ipynb) | Granger causality, and a check on the data first |
+| [06_spurious_regression](class_labs/06_spurious_regression.ipynb) | Milk and jobs, a spurious regression |

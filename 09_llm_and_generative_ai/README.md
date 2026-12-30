@@ -43,6 +43,12 @@ How language models work inside, and how to build reliable tools with them.
 | [07_chains_and_memory](07_chains_and_memory.ipynb) | Chains, routing and chat memory |
 | [08_agentic_ai](08_agentic_ai.ipynb) | A tool-using agent with limits and approval |
 | [09_finetuning_lora](09_finetuning_lora.ipynb) | LoRA from scratch and with PEFT |
+| [10_from_rnn_to_attention](10_from_rnn_to_attention.ipynb) | A sequence model, before and after attention |
+| [11_training_tokenisers](11_training_tokenisers.ipynb) | Your own tokenisers, compared |
+
+## Open-source notebooks
+
+The [open_source](open_source/README.md) folder has notebooks by **Sebastian Raschka**, **Andrej Karpathy** and **Valentina Alto**, with their licences. They are not part of the course code.
 
 ## Before you start
 

@@ -12,3 +12,9 @@ chromadb==0.5.23
 peft==0.15.2
 langchain-core==1.4.7
 langgraph==1.0.10
+tensorflow==2.16.2
+hmmlearn==0.3.3
+sklearn-crfsuite==0.5.0
+sentencepiece==0.2.0
+wordcloud==1.9.4
+networkx==3.4.2

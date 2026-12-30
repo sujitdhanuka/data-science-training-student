@@ -3,3 +3,7 @@ __pycache__/
 .venv/
 .env
 .DS_Store
+
+# made by the labs
+class_labs/fibo.py
+class_labs/*.png

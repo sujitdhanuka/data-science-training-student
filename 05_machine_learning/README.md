@@ -44,3 +44,16 @@ Methods that learn patterns from data, and the habits that keep results honest.
 | [06_boosting](06_boosting.ipynb) | Boosting from scratch and XGBoost |
 | [07_svm_and_knn](07_svm_and_knn.ipynb) | Margins, kernels and nearest neighbours |
 | [08_outlier_analysis](08_outlier_analysis.ipynb) | A ranked review list for payments |
+
+## Class labs
+
+Longer practice notebooks from classroom teaching, updated for current Python libraries. Labs first taught in R have been rewritten in Python.
+
+| Lab | Topic |
+|---|---|
+| [01_clustering_cereals](class_labs/01_clustering_cereals.ipynb) | Group breakfast cereals |
+| [02_clustering_retail](class_labs/02_clustering_retail.ipynb) | Group retail customers |
+| [03_knn](class_labs/03_knn.ipynb) | Nearest neighbours |
+| [04_decision_trees](class_labs/04_decision_trees.ipynb) | Decision trees |
+| [05_svm_back_orders](class_labs/05_svm_back_orders.ipynb) | Support vector machines for back orders |
+| [06_random_forest_xgboost](class_labs/06_random_forest_xgboost.ipynb) | Random forest and boosting on tennis points |
